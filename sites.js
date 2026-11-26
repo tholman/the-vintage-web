@@ -47,4 +47,5 @@ var sites = [
   "https://therentparty.com/",
   "https://www.berkshirehathaway.com/",
   "https://milk.com/wall-o-shame/",
+  "http://www.deathclock.com/",
 ];
